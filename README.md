@@ -91,6 +91,8 @@ See [coverage and limits](docs/report.md#coverage-and-limits) when building on i
 | Your next step | Resource |
 | --- | --- |
 | Draft and revise a screenplay | [Inkwell Plot](https://www.inkwell.software/plot?utm_source=github&utm_medium=referral&utm_campaign=fdx_inspect&utm_id=github_fdx_inspect&utm_source_platform=github&utm_content=readme_plot) |
+| Have Claude, ChatGPT, Gemini or Grok read a Plot script and export an FDX | [Connect your AI assistant to Plot](https://www.inkwell.software/mcp?utm_source=github&utm_medium=referral&utm_campaign=fdx_inspect&utm_id=github_fdx_inspect&utm_source_platform=github&utm_content=readme_mcp) |
+| Check a Fountain draft's structure | [Fountain validator](https://www.inkwell.software/tools/fountain-validator?utm_source=github&utm_medium=referral&utm_campaign=fdx_inspect&utm_id=github_fdx_inspect&utm_source_platform=github&utm_content=readme_fountain_validator) |
 | Prepare an import | [FDX import guide](https://www.inkwell.software/resources/guides/import-fdx?utm_source=github&utm_medium=referral&utm_campaign=fdx_inspect&utm_id=github_fdx_inspect&utm_source_platform=github&utm_content=readme_import) |
 | View an FDX without Final Draft, export a PDF, or convert a PDF to Fountain | [Screenplay converter](https://www.inkwell.software/tools/screenplay-converter?utm_source=github&utm_medium=referral&utm_campaign=fdx_inspect&utm_id=github_fdx_inspect&utm_source_platform=github&utm_content=readme_converter) |
 | Move your scripts out of Final Draft | [Switch from Final Draft](https://www.inkwell.software/resources/migrate/from-final-draft?utm_source=github&utm_medium=referral&utm_campaign=fdx_inspect&utm_id=github_fdx_inspect&utm_source_platform=github&utm_content=readme_migrate) |
